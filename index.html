@@ -55,11 +55,52 @@
 
       <section class="section" id="book">
         <h2>Book a session</h2>
-        <div
-          class="calendly-inline-widget"
-          data-url="https://calendly.com/lake-effect-bodywork"
-          style="min-width: 320px; height: 700px"
-        ></div>
+        <p class="session-picker-intro">Choose a session length to see open times.</p>
+        <div class="grid session-tiles">
+          <button
+            type="button"
+            class="card card-link session-tile"
+            data-calendly-url="https://calendly.com/lake-effect-bodywork/60-minute-session"
+          >
+            <h3>60-minute session</h3>
+            <p>Focused hands-on bodywork plus check-in and integration time.</p>
+            <span class="session-tile-cta">See times &rarr;</span>
+          </button>
+          <button
+            type="button"
+            class="card card-link session-tile"
+            data-calendly-url="https://calendly.com/lake-effect-bodywork/30min"
+          >
+            <h3>75-minute session</h3>
+            <p>Hands-on bodywork plus spacious check-in and integration time.</p>
+            <span class="session-tile-cta">See times &rarr;</span>
+          </button>
+          <button
+            type="button"
+            class="card card-link session-tile"
+            data-calendly-url="https://calendly.com/lake-effect-bodywork/90-minute-session"
+          >
+            <h3>90-minute session</h3>
+            <p>Extra time for deeper focus areas and slower transitions.</p>
+            <span class="session-tile-cta">See times &rarr;</span>
+          </button>
+          <button
+            type="button"
+            class="card card-link session-tile"
+            data-calendly-url="https://calendly.com/lake-effect-bodywork/120-minute-session"
+          >
+            <h3>120-minute session</h3>
+            <p>Extended support for complex needs and full-body nervous system care.</p>
+            <span class="session-tile-cta">See times &rarr;</span>
+          </button>
+        </div>
+        <div class="session-booking" hidden>
+          <button type="button" class="btn secondary session-back">&larr; All sessions</button>
+          <div class="session-calendly"></div>
+        </div>
+        <noscript>
+          <p><a href="https://calendly.com/lake-effect-bodywork">Book on Calendly</a></p>
+        </noscript>
         <script
           type="text/javascript"
           src="https://assets.calendly.com/assets/external/widget.js"

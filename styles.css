@@ -263,6 +263,76 @@ a.card-link:focus-visible {
   box-shadow: var(--shadow);
 }
 
+#book {
+  scroll-margin-top: 4.5rem;
+}
+
+.session-tiles[hidden],
+.session-booking[hidden] {
+  display: none;
+}
+
+/* 2x2 by default, 4 across on very wide screens, 1 column on phones */
+.session-tiles {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.session-tiles .session-tile {
+  grid-column: auto;
+}
+
+@media (min-width: 1600px) {
+  .session-tiles {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .session-tiles {
+    grid-template-columns: 1fr;
+  }
+}
+
+button.session-tile {
+  font: inherit;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 180ms ease, box-shadow 220ms ease, transform 180ms ease;
+}
+
+button.session-tile:hover,
+button.session-tile:focus-visible {
+  border-color: var(--accent);
+  box-shadow: var(--shadow);
+  transform: translateY(-1px);
+}
+
+.session-tile h3 {
+  margin-top: 0;
+}
+
+.session-tile-cta {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.session-picker-intro {
+  color: var(--muted);
+}
+
+.session-back {
+  color: var(--accent);
+  cursor: pointer;
+  font-size: 0.95rem;
+  margin-bottom: 0.8rem;
+}
+
+.session-calendly {
+  min-width: 320px;
+  height: 700px;
+}
+
 .schedule-notice {
   margin-top: 0;
   background: linear-gradient(180deg, #e8f4fc 0%, #dff0fb 100%);
