@@ -23,6 +23,15 @@ body {
   padding: 0;
 }
 
+/* site style: all copy renders lowercase */
+body,
+input,
+textarea,
+select,
+button {
+  text-transform: lowercase;
+}
+
 body {
   font-family: "Lora", "Georgia", serif;
   background-color: var(--bg);
@@ -319,6 +328,10 @@ button.session-tile:focus-visible {
 
 .session-picker-intro {
   color: var(--muted);
+}
+
+.session-time-note {
+  margin-top: 1.2rem;
 }
 
 .session-back {
